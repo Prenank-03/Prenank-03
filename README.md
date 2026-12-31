@@ -1,25 +1,208 @@
-<h1 align="center">Hi 👋, I'm Prenank Nilesh Phule</h1>
-<h3 align="center">A passionate frontend and python developer</h3>
 
-- 🔭 I’m currently working on **smart job intership tracker**
+<!-- ================================================= -->
+<!-- PRENANK PHULE | GITHUB PROFILE README              -->
+<!-- ================================================= -->
 
-- 🌱 I’m currently learning **framework jango flask APIs Backend**
+<div align="center">
 
-- 👯 I’m looking to collaborate on [proof of attendance protocal](https://github.com/Prenank-03/Proof-of-attendance-protocol-for-events)
+# PRENANK NILESH PHULE
 
-- 🤝 I’m looking for help with **samrt job intership tracker**
+### `Engineering Student | Python Backend Developer`
 
-- 💬 Ask me about **frontend full stack dev python**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=FFFFFF&center=true&vCenter=true&width=650&lines=Building+things+with+Python;Learning+Backend+Development;Turning+Ideas+Into+Projects;Debugging+Today%2C+Improving+Tomorrow" alt="Typing SVG" />
 
-- 📫 How to reach me **pprenank@gmail.com**
+<br/>
 
-- ⚡ Fun fact **stubborn**
+<a href="https://github.com/Prenank-03">
+  <img src="https://img.shields.io/badge/GitHub-Prenank--03-white?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+<a href="https://www.linkedin.com/in/prenank-phule-5580a643a/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-white?style=for-the-badge&logo=linkedin&logoColor=black"/>
+</a>
+<a href="mailto:pprenank@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-white?style=for-the-badge&logo=gmail&logoColor=black"/>
+</a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/prenank phule" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="prenank phule" height="30" width="40" /></a>
-<a href="https://instagram.com/prenank.3" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="prenank.3" height="30" width="40" /></a>
+<br/><br/>
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="Developer coding animation"/>
+
+</div>
+
+---
+
+## `01` / ABOUT ME
+
+```python
+class Prenank:
+    def __init__(self):
+        self.name = "Prenank Nilesh Phule"
+        self.role = "Python Backend Developer"
+        self.education = "Engineering Student"
+        self.interests = [
+            "Python Development",
+            "Backend Engineering",
+            "APIs",
+            "Problem Solving"
+        ]
+        self.current_focus = "Building real-world projects"
+
+    def goal(self):
+        return "Become a skilled software developer"
+
+me = Prenank()
+```
+
+- Currently building: **Smart Job Internship Tracker**
+- Learning: **Django, Flask, REST APIs and Backend Development**
+- Interested in: **Software Engineering and Open Source**
+- Looking for: **Internship opportunities and collaborations**
+- Fun fact: **Stubborn enough to debug until it works.**
+
+---
+
+## `02` / TECH STACK
+
+**Languages**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js&theme=dark" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nativescript.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/nativescript.svg" alt="nativescript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+**Frameworks & Backend**
+
+<p>
+<img src="https://skillicons.dev/icons?i=django,flask&theme=dark" />
+</p>
+
+**Tools & Development Environment**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,mysql&theme=dark" />
+</p>
+
+*Currently expanding my backend development toolkit.*
+
+---
+
+## `03` / FEATURED PROJECTS
+
+### 01. Smart Job Internship Tracker
+
+> A project focused on organizing and tracking job and internship opportunities.
+
+- Track applications and their status.
+- Organize opportunities in one place.
+- Build a structured application management system.
+
+**Status:** In development
+
+`Python` `Backend` `Database` `APIs`
+
+---
+
+### 02. Proof of Attendance Protocol for Events
+
+> An event attendance verification project.
+
+[Explore Repository →](https://github.com/Prenank-03/Proof-of-attendance-protocol-for-events)
+
+**Looking for collaborators and contributors.**
+
+---
+
+## `04` / GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Prenank-03&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prenank-03&layout=compact&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=AAAAAA" />
+
+<br/><br/>
+
+<img width="49%" src="https://streak-stats.demolab.com?user=Prenank-03&theme=transparent&hide_border=true&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPrenank-03&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&style=for-the-badge&color=black" />
+
+<img src="https://img.shields.io/github/stars/Prenank-03/Proof-of-attendance-protocol-for-events?style=for-the-badge&label=FEATURED%20PROJECT%20STARS&color=black" />
+
+</div>
+
+---
+
+## `05` / CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Prenank-03&bg_color=00000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" />
+
+</div>
+
+---
+
+## `06` / CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Prenank-03/Prenank-03/output/github-snake.svg" alt="GitHub contribution snake animation" />
+
+</div>
+
+---
+
+## `07` / CURRENT LEARNING ROADMAP
+
+```text
+PYTHON DEVELOPMENT
+    |
+    +-- Python Fundamentals
+    |
+    +-- Object-Oriented Programming
+    |
+    +-- Git & GitHub
+    |
+    +-- SQL & Databases
+    |
+    +-- Django / Flask
+    |
+    +-- REST APIs
+    |
+    +-- Backend Projects
+    |
+    +-- Testing & Deployment
+    |
+    +-- Internship Preparation
+```
+
+---
+
+## `08` / LET'S CONNECT
+
+<div align="center">
+
+**Have an interesting project or collaboration idea?**
+
+<a href="https://github.com/Prenank-03">
+  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/prenank-phule-5580a643a/">
+  <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:pprenank@gmail.com">
+  <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Prenank-03&style=flat-square&color=black&label=PROFILE+VIEWS" />
+
+<br/>
+
+### `BUILD • LEARN • REPEAT`
+
+<sub>Designed with curiosity and a little stubbornness.</sub>
+
+</div>
